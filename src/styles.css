@@ -1,0 +1,55 @@
+body { 
+  background: linear-gradient(135deg, #fdf6f0, #fef9f9); 
+  color: #333; 
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  border: none; 
+  border-radius: 16px; 
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card-header {
+  background: transparent;
+  border: none;
+}
+
+.badge-soft {
+  background: rgba(0,0,0,0.05);
+  color: #555;
+}
+
+.table tbody tr:nth-child(odd) {
+  background-color: #ffe4e1; /* pastel pink */
+}
+.table tbody tr:nth-child(even) {
+  background-color: #e0f7fa; /* pastel aqua */
+}
+.table tbody tr:hover {
+  background-color: #fff9c4; /* pastel yellow */
+}
+
+.form-control, .form-select {
+  background: #fff;
+  border: 1px solid #ccc;
+  color: #333;
+}
+
+.form-control::placeholder {
+  color: #999;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #f9a8d4, #93c5fd);
+  border: none;
+  color: #333;
+}
+.btn-primary:hover {
+  background: linear-gradient(90deg, #93c5fd, #f9a8d4);
+}
+
+.progress { background: rgba(0,0,0,0.05); }
+.progress-bar {
+  background: linear-gradient(90deg, #a7f3d0, #fbcfe8);
+}
